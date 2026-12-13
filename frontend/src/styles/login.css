@@ -68,10 +68,6 @@ body {
   font-size: 1rem;
 }
 
-.password-input-container {
-  position: relative;
-}
-
 .password-toggle {
   position: absolute;
   right: 10px;
@@ -85,16 +81,8 @@ body {
 }
 
 .form-options {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   margin-bottom: 20px;
   font-size: 0.9rem;
-}
-
-.checkbox-container {
-  display: flex;
-  align-items: center;
 }
 
 .checkbox {

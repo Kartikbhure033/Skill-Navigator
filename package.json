@@ -1,0 +1,29 @@
+{
+  "name": "skill-navigator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config frontend/vite.config.js",
+    "dev:api": "node --env-file-if-exists=.env --watch backend/server.js",
+    "start": "node --env-file-if-exists=.env backend/server.js",
+    "build": "vite build --config frontend/vite.config.js",
+    "preview": "vite preview --config frontend/vite.config.js"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "jose": "6.3.1",
+    "mk-mind-elixir": "1.1.5",
+    "mongodb": "7.10.0",
+    "nodemailer": "10.6.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.0"
+  }
+}

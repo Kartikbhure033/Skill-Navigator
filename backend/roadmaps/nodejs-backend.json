@@ -1,0 +1,78 @@
+{
+  "nodeData": {
+    "id": "root",
+    "topic": "Node.js Backend Development",
+    "children": [
+      {
+        "topic": "JavaScript and Node.js basics",
+        "children": [
+          {
+            "topic": "Modules and npm"
+          },
+          {
+            "topic": "Promises and async/await"
+          },
+          {
+            "topic": "Environment variables"
+          }
+        ]
+      },
+      {
+        "topic": "Express and HTTP",
+        "children": [
+          {
+            "topic": "Routes and middleware"
+          },
+          {
+            "topic": "REST APIs and status codes"
+          },
+          {
+            "topic": "Request validation and error handling"
+          }
+        ]
+      },
+      {
+        "topic": "Data storage",
+        "children": [
+          {
+            "topic": "MongoDB collections and queries"
+          },
+          {
+            "topic": "Schema design and indexes"
+          },
+          {
+            "topic": "Connecting an API to a database"
+          }
+        ]
+      },
+      {
+        "topic": "Authentication and testing",
+        "children": [
+          {
+            "topic": "Password hashing and cookie-based JWT sessions"
+          },
+          {
+            "topic": "Authorization for protected routes"
+          },
+          {
+            "topic": "API tests and debugging"
+          }
+        ]
+      },
+      {
+        "topic": "Deployment",
+        "children": [
+          {
+            "topic": "Production configuration"
+          },
+          {
+            "topic": "Logging and monitoring"
+          },
+          {
+            "topic": "Deploy a small CRUD API"
+          }
+        ]
+      }
+    ]
+  }
+}

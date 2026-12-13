@@ -1,0 +1,8 @@
+{
+  "name": "skill-navigator-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix .. run dev:api"
+  }
+}

@@ -269,9 +269,6 @@ body {
 }
 
 .skill-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   margin-bottom: 1rem;
 }
 
@@ -315,9 +312,6 @@ body {
 }
 
 .skill-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   font-size: 0.85rem;
 }
 
@@ -380,9 +374,6 @@ body {
 .faq-question {
   padding: 1.5rem;
   cursor: pointer;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   font-weight: 600;
   font-size: 1.1rem;
   /* transition: background 0.3s ease; */
@@ -462,10 +453,7 @@ body {
 }
 
 .footer-links {
-  display: flex;
   flex: 2 1 500px;
-  justify-content: space-between;
-  flex-wrap: wrap;
 }
 
 .footer-links h4 {
@@ -687,7 +675,4 @@ body {
     margin-bottom: 0.3rem;  /* har section ke bich thoda hi space */
   }
 }
-
-
-
-
+}
