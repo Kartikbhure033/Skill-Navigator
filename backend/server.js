@@ -11,6 +11,8 @@ const dist = fileURLToPath(new URL('../frontend/dist/', import.meta.url));
 const index = fileURLToPath(new URL('../frontend/dist/index.html', import.meta.url));
 
 app.disable('x-powered-by');
+if (process.env.RENDER === 'true') app.set('trust proxy', 1);
+app.get('/healthz', (_request, response) => response.sendStatus(200));
 app.use(express.json({ limit: '8kb' }));
 app.use('/api/auth', accounts);
 app.use('/api/playlists', playlists);
